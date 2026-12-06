@@ -26,9 +26,8 @@ Four cases on synthetic banking data, each fully reproducible:
 
 No fabricated benchmarks — every case ships with the scripts and the measurement method, so the numbers are yours to reproduce.
 
-## Currently building
-
-- **prod-support-toolkit** — log analysis and SQL diagnostic scripts from real L3 support workflows (sanitised, synthetic data only)
+### [prod-support-toolkit](https://github.com/Vinayakj1/prod-support-toolkit)
+How L3 production support actually works, packaged: a Python log analyser (with unit tests) that groups errors by signature and timelines an incident, five Oracle diagnostic scripts (long-running sessions, blocking locks, invalid objects, tablespace usage, top SQL), and runbook templates for Sev-2 incidents, database slowness, failed batch jobs, and rollbacks. All sample data synthetic and sanitised.
 
 ## Tech I work with
 
