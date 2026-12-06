@@ -10,7 +10,10 @@
 - **Database engineering** — Oracle SQL & PL/SQL: performance tuning, explain-plan diagnosis, data fixes on live systems
 - **L3 production support** — incident triage and root-cause analysis, permanent fixes (not just workarounds), enhancements, and client-site delivery
 
-## Featured project
+## Featured projects
+
+### [banking-rest-api](https://github.com/Vinayakj1/banking-rest-api)
+A Spring Boot banking service: accounts, atomic money transfers built on an append-only double-entry ledger, idempotency keys so a retried transfer never double-posts, account status transitions, and a consistent error model. H2 by default for zero-setup runs, Oracle profile via Docker. Unit + MockMvc tests included.
 
 ### [plsql-performance-lab](https://github.com/Vinayakj1/plsql-performance-lab)
 Oracle PL/SQL performance tuning, shown the way it happens in production: slow query → explain plan → diagnosis → fix → verify.
@@ -25,7 +28,6 @@ No fabricated benchmarks — every case ships with the scripts and the measureme
 
 ## Currently building
 
-- **banking-rest-api** — a Spring Boot accounts & transactions service with tests and Docker, modelled on real banking integration patterns
 - **prod-support-toolkit** — log analysis and SQL diagnostic scripts from real L3 support workflows (sanitised, synthetic data only)
 
 ## Tech I work with
